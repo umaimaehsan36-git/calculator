@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#cfd9df,#e2ebf0,#d6e5dd);
+    font-family: Arial, sans-serif;
+}
+
+.wrapper {
+    display: flex;
+    gap: 40px;
+}
+
+/* Calculator Base */
+.calculator {
+    width: 300px;
+    padding: 25px;
+    border-radius: 35px;
+}
+
+/* Dark Theme */
+.dark {
+    background: #1e1e1e;
+    color: white;
+    box-shadow: 15px 15px 30px rgba(0,0,0,0.4),
+                -10px -10px 20px rgba(255,255,255,0.05);
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.mode {
+    background: #2c2c2c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.display {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.small {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.result {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Buttons */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    height: 55px;
+    border-radius: 15px;
+    border: none;
+    font-size: 18px;
+    background: #2a2a2a;
+    color: white;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5),
+                -3px -3px 8px rgba(255,255,255,0.05);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.green {
+    background: #4e6b58;
+}
